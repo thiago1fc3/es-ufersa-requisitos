@@ -1,13 +1,14 @@
-<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" style="background: transparent; background-color: transparent;" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="736px" height="632px" viewBox="-0.5 -0.5 736 632" content="&lt;mxfile&gt;&lt;diagram id=&quot;23iRSUPoRavnBvh4doch&quot; name=&quot;Padrão Arquitetural&quot;&gt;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&lt;/diagram&gt;&lt;/mxfile&gt;">
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" style="background: #ffffff; background-color: light-dark(#ffffff, #121212);" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="736px" height="632px" viewBox="-0.5 -0.5 736 632" content="&lt;mxfile&gt;&lt;diagram id=&quot;23iRSUPoRavnBvh4doch&quot; name=&quot;Padrão Arquitetural&quot;&gt;7V3dd6I4G/9b3gvPefdCDuFLuLTWzvScTu2q3d256kGMyhaJC9jW+es3gQQhCYqKtZ2dntktJCHA8/l7njykLb23fPsSuavFNzSFQUtTp28t/bqlaUAFAP8iLRvaYhlG1jKP/Clt2zaM/B+QXUpb1/4UxqWBCUJB4q/KjR4KQ+glpTY3itBredgMBeW7rtw5FBpGnhuIrX/602SRtdpaZ9v+FfrzBbszsJysZ+J6z/MIrUN6v5amz9KfrHvpsrnoi8YLd4peC016v6X3IoSS7Gj51oMBIS4jW3bdTUVv/twRDJM6F+j0jV7cYA3ZI6cPlmwYMV5glPiYNnfuBAYPKPYTH4W4a4KSBC1b+hUb0A38OelI0Aq3LpJlgE8APsRvuSKTLd/mRGCUiRv7nrJykwRG4Y0fBMOUiVczfDiiN5767nwIX8jVCcTzXZv5gAg952xRFa3U3kMBitLn1qfpD+0ttqsehFo6MXeFaZmgg29+JZKRUpa8KnwrNFGyfoFoCZNog4ewXsPMLqE6kMv261agTDZmURQmgw50qRDP87m3jMQHlJcVfDX/e3z1PGhiRZPwVbd0R5+eh69AN+rx1WqArYCxcRdfV8gPk/Qm5hX+hymJn6anpv+ZeEAvbZS1dcRGQM7YDOVGWVvHlE0JJPfm2zRJo3RKyb1V7iHxP/0qtcKQEE7FZ27kUTcDyOnUjRdpH+DkKEQhzEWICSMRxdeFn8DRyvXIHK9Y3Muq0IBkMZ9ABasj2ouOropyZWgNCJamf2R7cQZjgR21PdVlxkLTDcNsyFh0yiyV2QpLwlLNthpwASJLR1+7w/61wFj8MkmZUS7loIdfHUYS1i796ZRcfhXB2P/hTtKpiGKVjQ/RQ3edYFnJVG8nvas4FKHEpaLWdtRmGGNxRtyWKJuEMXoTrtkQ+NIb3N/cfvnFF4EvOsMx78CXTg0TSKD9qv5r5gEKZUSrCPJlr2/almJ0SiRo66JoOrZias72pyNSpGM2QBH1CLAB9MwZazwSkAEOu1Mx2LZNmZ9XHNruODUghQoqBgPAzZ4qxF7/Fj/DxFtQhSpopdzvufEqC01n/huBGqLyprSDUf8FZiSUuUjPjz0EHCVwV3japxccF6MnL/BT2eNVU1VNtSM6NYppRLnNRb4++uUlTy/rqyTG0RTHkKCWJuTTlsinFRDCxCs3LAmq9c+axNRXXkaTLu6M5pP/E4HEh+zXbymZ1BkKk/bMXfrBJhv6FQYvkPC40J/ZTtILtNVbsSO7KekJUbR0g0Lfixv5Lv6NRcFN1hHJcewc57mrqiGvlJqk01Az+6sGkGCpNn59zw/n4pUoWi3ckE6pZW3EzbR9jJVDOpvKXiftSSJ8wQzPwWajwkSYnCZaClO9omhavnk+F37eybOPpyNzZvLZpmJSGrfNoLQ5XmkmyNhUPPit8KRT6KEodUntZOF7zyGM6eP5IVZmRgN+bIFfO8cVHqc0bhYgN+GJM/XjVeBu2PDAxx2a+j9/uUJR4qbKuxVKfDQnv7sPt3hQ7+62fz9mkoyVIBPmbEgVSNgTngi2pwljIPpm+1y+WcRMFb5ZvwpRasCpmYbhegkxAxkO8tDS9w6O2Q525IADMjIvLgMyQG3ALpoyu1gPyeSEPp4C7/KG1tFvmBPn+DesdnayF24CienO/vfdC1/2IxbeSEhhhIA5rvo3mgS5uD+wf1PiBJvPOXz6Zw3XchCS87I+CJGgDFlipAHCG6Iq/f7Yf+xXmeFLxGoSvlQivkrpP1iPmzDrZkegI5zOIUv9YE+5QHMUukF/28rl9bZj7hAR4pQ+f2MUtKHpPkK6MmMwMaLNX+R6xWSn33N3gU+u30pnG3qG/fxrN/SXLOgFnHspnf9BBQYoOz1NjNaRB8tKnrjRHDJ+UXtMyLKTWxEM8HO9lNevTnK54gpC9+Hh7rbXHd8O7j+S/BcT/FVLAoVcRWOpCstRtHKsDgxHsExAPZfySPNIo8dv/eFIYM8eeHj4Skopgd4ANYHJZeRMSdrjXOjSubAZsm29ZIgUDYA9xig9e4CRj9+WaNcpFkrbxcLmLA+99IFod0GNNEtxAMd8w1YKSQaHT4dnFpJOtOWzZO6yfrLUGpsns77CPN0ocjeFYdQe7XgF6W220pdNuJXFnHq1xNNmyrRV9MdRv9cd9U/V8xor4U3reb7ewZbFLTGKlKK5JhTdFk3mt8F1/+4T0tE0BO+TLyAWvY92LlKK8KB///jtJ6GkRCjPR0kxlu3/1es/EJj1c5BTV9+RnM4HWMbha0R0yVq+tEbEboAAeo3sz89W+jNzpx3Xk8n5xLBM1ZCKtlM/4bmPb2YTdkAsxRv2Hwaj2/FgeHuyq69BoT2W4ABy5Zi+pAWStM35jKqoBCNMx+6XT0rIC1JSTD1+6Y77f3a/f0ZK5rjlApRk4WuBkg/DwfVj71PKpHFB7XZEyNQbDD9UUvbAAhqSYiXxu7/6yliMj/9oDpZp+8MuWSVaI9wSHdv14Fv39qMlEXNIXAWiz5FE5OyRZmkCX86VfXdEH3l7fzPsjsbDx9748cPpU27LqqzfOfjDeV5dUigIZFW5jTBIzEuennV885Ms6aiZ9PR7oWubbSQnpWRjdhXQLS5VaRjvlqrU08UUbx297I9YiysrLINWXFlhYdL7r6zkKwKN8nXLIt3hs8naO3JoZzL5IzMFnJUplg4uyBR5APwJmGKc0wJ2jrKAtmVckJPmZ+WkmC++FovZWFbJ2wSkIDEihmxPKDTJ5OFukjfkBYSDdZLW3VE8QaHFTgoeEJM7ZWRgAhFRy9YxyKpxA4UpQBVRNc1wCFRFGR16+ceypS+g1FaN0ueaBUM7EoTua6wrk7X3DJOnVz9ZPKHJ3/hpYhHP9VVTMwjn8YVTUui8t6rlYObpusoxz1ZYymhPRGQBpQn2ATFNPR483PYE5n3Qsi4YvfgefJqs46y0K27J69kbYJbp6IparjM3NQxzJPwyFVly1m6GY6bAm/eoEsi91SHOquxGdroa5lqMA5CbLbqW3B5dwLcA6yKcObKMTIoGjmSZXptlktoywD76PHeJh+Goiqoa23oO3nEqZrHaozx9Ra3HEXUUAFy63NAAlxKU2gEAS1KXBAU0Lij1dfvStVkX0+362Y2OzBybF2NZnW/JhY/jqr6tK8HUNBSIy6EAh1swNcy+tOKB7sPCZx7Jd4Jq9jmgpfPfCWZfJ/LfIEpbZZ83Ok7FxB2t/leMms2NTZOlPCx7Xk9gFGKpixXfQyGhwCq69VIBc1d+AzDMMDWFD3mkqLkjwWAdrQnBEsu3HrrXw1ZPb9naAHd0h78/3o7748dh904QuU9SoX9E5WyJKZJSE3CuFQSgiVF9b3A/Hg7u7j5lFbLk+2tgWIoY2TsdWaTRSFm3uN4+GPa+9kfjYRfH95+QqLq5TXnsqO7GMP5cNAWmmNwtogiqjDIAwGVtczRwwDcitZw4MCRenMnCBZy4UWNjsIqNhvjdgnbtNVRnZ6F8rLC5UOU+Qvt2DZK60MlqGSpzjMFe3Y0mT6xUJmEC0nGVZx5lsKNmcmZVQI/RAi0n67gAKK+kuTyUJzrZ9kWb5QQF2/P563iTvit884J1nEqKuEFBEwZU6yi8qgOJ/dQkmt5IWtTYHS80p+kHJPWnXbIl4fbuuIVUSFaEB0IooNXPzOQOuRQLGJdLzTDcd8IWDSl4xsfb31W7NMSbOIHL9trPBj5O1mGyzo7x7O6S6Bu9x3WE8DNq6ohshsD1ZVfEuKcdY/7OCnfb7vnglPZIoFqcPgQmfVLoIh65vURTeh110OK3/6MFWgfkkZZrss9lQLYLWMfk/54bw7judgCEx/T793NBXYkkMq07vXSaGHCb2wGHytCJWag2V8rR1rmYBM1mMTw5ycTuUtsAyW0Gyz8caJRotpjlhwtXVWeL8Qlvx+oZG1N7D8gi56bOFbQBvnS+4tsucSLTFNCpxT1OgzlIS4yYfhnET24Qq8HfTfojVyhmKE63mW1sNK3yAhloxGSCso61+Z1pG7KYYpFHTch2qHWUZ2d3w7Oj6jS0+tlb9vYlxMYs6wUQG7v1r8DvvxP4lbdMIjtU4dvESeT6qeBicSVxWyNl6A7ntt83OmTbnxy0mlRV0KeVrY+qN1YIW16/yutdZftZSUxP7UVhhtWKpoeVjV3C8hyz1CdnDuhw0TxZ4nl/5qTQh3kXklZlbQX/cjzUviCrLPEDnBB9IOhVvbpiNhapYtRlAlaXdCrQKqO3NuA2qmgGaFli3fmxCmY7Dq9gjVXBnmb9tEb1TpaVb17v0ksP3XXENMquVFO5P/XBV+HwnxqVxx+6TQk+3f6Zkmz49o/B6P1/AQ==&lt;/diagram&gt;&lt;/mxfile&gt;">
     <defs>
         <style>
-            @keyframes ge-flow-animation-wHlzkij_edh3i_H4agUO {
+            @keyframes ge-flow-animation-O4ADTmBmd0WQTkxSPhA0 {
   to {
     stroke-dashoffset: 0;
   }
 }
         </style>
     </defs>
+    <rect fill="#ffffff" width="100%" height="100%" x="0" y="0" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
     <g>
         <g>
             <rect x="130" y="240" width="545" height="140" fill="#d0cee2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(208, 206, 226), rgb(59, 57, 74));"/>
@@ -125,7 +126,7 @@
             </g>
         </g>
         <g>
-            <path d="M 185 75 L 185 173.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
+            <path d="M 185 75 L 185 173.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
             <path d="M 185 178.88 L 181.5 171.88 L 185 173.63 L 188.5 171.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
         </g>
         <g>
@@ -152,7 +153,7 @@
             <rect x="654.27" y="179" width="100" height="30" fill="#cce5ff" stroke="#36393d" transform="rotate(90,704.27,194)" pointer-events="all" style="fill: light-dark(rgb(204, 229, 255), rgb(24, 46, 68)); stroke: light-dark(rgb(54, 57, 61), rgb(186, 189, 192));"/>
         </g>
         <g>
-            <g transform="translate(-0.5 -0.5)rotate(90 704.2699999999998 193.99999999999977)">
+            <g transform="translate(-0.5 -0.5)rotate(90 704.27 194)">
                 <switch>
                     <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
                         <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 194px; margin-left: 704px;">
@@ -191,7 +192,7 @@
             </g>
         </g>
         <g>
-            <path d="M 612 77 L 611.92 172.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
+            <path d="M 612 77 L 611.92 172.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
             <path d="M 611.92 177.88 L 608.42 170.88 L 611.92 172.63 L 615.42 170.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
         </g>
         <g>
@@ -413,7 +414,7 @@
             <rect x="670" y="292" width="70" height="30" fill="#d0cee2" stroke="#56517e" transform="rotate(90,705,307)" pointer-events="all" style="fill: light-dark(rgb(208, 206, 226), rgb(59, 57, 74)); stroke: light-dark(rgb(86, 81, 126), rgb(164, 160, 198));"/>
         </g>
         <g>
-            <g transform="translate(-0.5 -0.5)rotate(90 705 307.0000000000002)">
+            <g transform="translate(-0.5 -0.5)rotate(90 705 307)">
                 <switch>
                     <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
                         <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 307px; margin-left: 705px;">
@@ -452,7 +453,7 @@
             </g>
         </g>
         <g>
-            <path d="M 307.5 325 L 208.99 408.09" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
+            <path d="M 307.5 325 Q 307.5 325 208.99 408.09" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
             <path d="M 204.97 411.48 L 208.07 404.29 L 208.99 408.09 L 212.58 409.64 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
         </g>
         <g>
@@ -476,7 +477,7 @@
             </g>
         </g>
         <g>
-            <path d="M 366.17 325 L 345.76 404.83" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
+            <path d="M 366.17 325 L 345.76 404.83" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
             <path d="M 344.46 409.92 L 342.8 402.27 L 345.76 404.83 L 349.59 404 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
         </g>
         <g>
@@ -500,7 +501,7 @@
             </g>
         </g>
         <g>
-            <path d="M 385.43 325 L 469.33 406.56" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
+            <path d="M 385.43 325 L 469.33 406.56" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
             <path d="M 473.09 410.22 L 465.63 407.85 L 469.33 406.56 L 470.51 402.83 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
         </g>
         <g>
@@ -524,14 +525,14 @@
             </g>
         </g>
         <g>
-            <path d="M 432.5 325 L 595.21 408.1" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
+            <path d="M 432.5 325 L 595.21 408.1" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
             <path d="M 599.88 410.49 L 592.06 410.42 L 595.21 408.1 L 595.24 404.19 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
         </g>
         <g>
             <g transform="translate(-0.5 -0.5)">
                 <switch>
                     <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-end; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 368px; margin-left: 516px;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-end; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 368px; margin-left: 517px;">
                             <div style="box-sizing: border-box; font-size: 0; text-align: left; color: black; ">
                                 <div style="display: inline-block; font-size: 12px; font-family: &quot;Arial&quot;, &quot;Helvetica&quot;; color: light-dark(black, #ededed); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
                                     <div style="padding:2px;border:1px solid gray;background:yellow;border-radius:2px;">
@@ -541,7 +542,7 @@
                             </div>
                         </div>
                     </foreignObject>
-                    <text x="516" y="368" fill="black" font-family="&quot;Arial&quot;, &quot;Helvetica&quot;" font-size="12px">
+                    <text x="517" y="368" fill="black" font-family="&quot;Arial&quot;, &quot;Helvetica&quot;" font-size="12px">
                         3.5
                     </text>
                 </switch>
@@ -555,7 +556,7 @@
             <g transform="translate(-0.5 -0.5)">
                 <switch>
                     <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 48px; height: 1px; padding-top: 593px; margin-left: 181px;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 48px; height: 1px; padding-top: 592px; margin-left: 181px;">
                             <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
                                 <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
                                     DB
@@ -616,7 +617,7 @@
             </g>
         </g>
         <g>
-            <path d="M 345 440 L 345 542.51" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
+            <path d="M 345 440 L 345 542.51" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
             <path d="M 345 547.76 L 341.5 540.76 L 345 542.51 L 348.5 540.76 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
         </g>
         <g>
@@ -640,7 +641,7 @@
             </g>
         </g>
         <g>
-            <path d="M 475 440 L 475 542.51" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
+            <path d="M 475 440 L 475 542.51" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
             <path d="M 475 547.76 L 471.5 540.76 L 475 542.51 L 478.5 540.76 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
         </g>
         <g>
@@ -664,7 +665,7 @@
             </g>
         </g>
         <g>
-            <path d="M 605 440 L 605 495.17 L 604.9 544.01" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
+            <path d="M 605 440 L 605 495.2 L 604.9 544.01" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
             <path d="M 604.89 549.26 L 601.4 542.25 L 604.9 544.01 L 608.4 542.27 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
         </g>
         <g>
@@ -688,7 +689,7 @@
             </g>
         </g>
         <g>
-            <path d="M 205 440 L 205 538.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
+            <path d="M 205 440 L 205 538.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
             <path d="M 205 543.88 L 201.5 536.88 L 205 538.63 L 208.5 536.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
         </g>
         <g>
@@ -744,7 +745,7 @@
             <g transform="translate(-0.5 -0.5)">
                 <switch>
                     <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 96px; height: 1px; padding-top: 191px; margin-left: 572px;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 96px; height: 1px; padding-top: 192px; margin-left: 572px;">
                             <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
                                 <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
                                     CONTROLLERS
@@ -759,13 +760,13 @@
             </g>
         </g>
         <g>
-            <rect x="344.25" y="179" width="116.5" height="30" fill="#cce5ff" stroke="#36393d" stroke-dasharray="3 3" pointer-events="all" style="fill: light-dark(rgb(204, 229, 255), rgb(24, 46, 68)); stroke: light-dark(rgb(54, 57, 61), rgb(186, 189, 192));"/>
+            <rect x="344.25" y="180" width="116.5" height="30" fill="#cce5ff" stroke="#36393d" stroke-dasharray="3 3" pointer-events="all" style="fill: light-dark(rgb(204, 229, 255), rgb(24, 46, 68)); stroke: light-dark(rgb(54, 57, 61), rgb(186, 189, 192));"/>
         </g>
         <g>
             <g transform="translate(-0.5 -0.5)">
                 <switch>
                     <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 114px; height: 1px; padding-top: 194px; margin-left: 345px;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 115px; height: 1px; padding-top: 195px; margin-left: 345px;">
                             <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
                                 <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
                                     ORCHESTRATORS
@@ -773,187 +774,28 @@
                             </div>
                         </div>
                     </foreignObject>
-                    <text x="403" y="198" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                    <text x="403" y="199" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
                         ORCHESTRATORS
                     </text>
                 </switch>
             </g>
         </g>
         <g>
-            <path d="M 512.5 194 L 467.12 194" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
-            <path d="M 461.87 194 L 468.87 190.5 L 467.12 194 L 468.87 197.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 512.69 194.19 L 467.12 194.9" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
+            <path d="M 461.87 194.98 L 468.81 191.37 L 467.12 194.9 L 468.92 198.37 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 525 181.5 L 537.5 194 L 525 206.5 L 512.5 194 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 521.25 187.75 L 525 192.5 L 528.75 187.75 L 529.75 189.13 L 526.11 194 L 529.75 198.88 L 528.75 200.25 L 525 195.5 L 521.25 200.25 L 520.25 198.88 L 523.87 194 L 520.25 189.13 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 571.47 192.97 L 537.5 194" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
         </g>
         <g>
             <g transform="translate(-0.5 -0.5)">
                 <switch>
                     <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 182px; margin-left: 487px;">
-                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
-                                <div style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
-                                    yes
-                                </div>
-                            </div>
-                        </div>
-                    </foreignObject>
-                    <text x="487" y="186" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="11px" text-anchor="middle">
-                        yes
-                    </text>
-                </switch>
-            </g>
-        </g>
-        <g>
-            <path d="M 525 181.5 L 537.5 194 L 525 206.5 L 512.5 194 Z" fill="#fff2cc" stroke="#d6b656" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(255, 242, 204), rgb(40, 29, 0)); stroke: light-dark(rgb(214, 182, 86), rgb(109, 81, 0));"/>
-            <path d="M 521.25 187.75 L 525 192.5 L 528.75 187.75 L 529.75 189.12 L 526.11 194 L 529.75 198.87 L 528.75 200.25 L 525 195.5 L 521.25 200.25 L 520.25 198.87 L 523.87 194 L 520.25 189.12 Z" fill="#d6b656" stroke="#d6b656" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(214, 182, 86), rgb(109, 81, 0)); stroke: light-dark(rgb(214, 182, 86), rgb(109, 81, 0));"/>
-        </g>
-        <g>
-            <path d="M 571.47 192.97 L 537.5 194" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
-        </g>
-        <g>
-            <g transform="translate(-0.5 -0.5)">
-                <switch>
-                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 150px; margin-left: 527px;">
-                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
-                                <div style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); white-space: nowrap; ">
-                                    <span style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); font-family: system-ui, Ubuntu, &quot;Droid Sans&quot;, sans-serif; font-size: 9px; text-align: start; text-wrap-mode: wrap;">
-                                        Should multiple use cases be orchestrated?
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
-                    </foreignObject>
-                    <text x="527" y="153" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="11px" text-anchor="middle">
-                        Should multiple use cases be orchestrated?
-                    </text>
-                </switch>
-            </g>
-        </g>
-        <g>
-            <path d="M 289 194 L 337.88 194" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
-            <path d="M 343.13 194 L 336.13 197.5 L 337.88 194 L 336.13 190.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
-        </g>
-        <g>
-            <g transform="translate(-0.5 -0.5)">
-                <switch>
-                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 182px; margin-left: 324px;">
-                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
-                                <div style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
-                                    yes
-                                </div>
-                            </div>
-                        </div>
-                    </foreignObject>
-                    <text x="324" y="186" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="11px" text-anchor="middle">
-                        yes
-                    </text>
-                </switch>
-            </g>
-        </g>
-        <g>
-            <path d="M 230 194.43 L 264 194" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
-        </g>
-        <g>
-            <g transform="translate(-0.5 -0.5)">
-                <switch>
-                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 151px; margin-left: 274px;">
-                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
-                                <div style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ededed); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); white-space: nowrap; ">
-                                    <span style="font-family: system-ui, Ubuntu, &quot;Droid Sans&quot;, sans-serif; text-align: start; text-wrap-mode: wrap;">
-                                        <font style="font-size: 9px;">
-                                            Should multiple use cases be orchestrated?
-                                        </font>
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
-                    </foreignObject>
-                    <text x="274" y="154" fill="#000000" font-family="&quot;Helvetica&quot;" font-size="11px" text-anchor="middle">
-                        Should multiple use cases be orchestrated?
-                    </text>
-                </switch>
-            </g>
-        </g>
-        <g>
-            <path d="M 276.5 181.5 L 289 194 L 276.5 206.5 L 264 194 Z" fill="#fff2cc" stroke="#d6b656" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(255, 242, 204), rgb(40, 29, 0)); stroke: light-dark(rgb(214, 182, 86), rgb(109, 81, 0));"/>
-            <path d="M 272.75 187.75 L 276.5 192.5 L 280.25 187.75 L 281.25 189.12 L 277.61 194 L 281.25 198.87 L 280.25 200.25 L 276.5 195.5 L 272.75 200.25 L 271.75 198.87 L 275.37 194 L 271.75 189.12 Z" fill="#d6b656" stroke="#d6b656" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(214, 182, 86), rgb(109, 81, 0)); stroke: light-dark(rgb(214, 182, 86), rgb(109, 81, 0));"/>
-        </g>
-        <g>
-            <path d="M 402.58 209 L 402.58 252 L 402.94 289.65" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
-            <path d="M 402.99 294.9 L 399.42 287.94 L 402.94 289.65 L 406.42 287.87 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
-        </g>
-        <g>
-            <g transform="translate(-0.5 -0.5)">
-                <switch>
-                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-end; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 252px; margin-left: 403px;">
-                            <div style="box-sizing: border-box; font-size: 0; text-align: left; color: black; ">
-                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Arial&quot;, &quot;Helvetica&quot;; color: light-dark(black, #ededed); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
-                                    <div style="padding:2px;border:1px solid gray;background:yellow;border-radius:2px;">
-                                        2.3
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </foreignObject>
-                    <text x="403" y="252" fill="black" font-family="&quot;Arial&quot;, &quot;Helvetica&quot;" font-size="12px">
-                        2.3
-                    </text>
-                </switch>
-            </g>
-        </g>
-        <g>
-            <path d="M 276.5 206.5 L 276.5 250.75 L 275.86 289.65" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
-            <path d="M 275.77 294.9 L 272.38 287.85 L 275.86 289.65 L 279.38 287.96 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
-        </g>
-        <g>
-            <g transform="translate(-0.5 -0.5)">
-                <switch>
-                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-end; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 251px; margin-left: 276px;">
-                            <div style="box-sizing: border-box; font-size: 0; text-align: left; color: black; ">
-                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Arial&quot;, &quot;Helvetica&quot;; color: light-dark(black, #ededed); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
-                                    <div style="padding:2px;border:1px solid gray;background:yellow;border-radius:2px;">
-                                        2.1
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </foreignObject>
-                    <text x="276" y="251" fill="black" font-family="&quot;Arial&quot;, &quot;Helvetica&quot;" font-size="12px">
-                        2.1
-                    </text>
-                </switch>
-            </g>
-        </g>
-        <g>
-            <g transform="translate(-0.5 -0.5)">
-                <switch>
-                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 212px; margin-left: 290px;">
-                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
-                                <div style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
-                                    no
-                                </div>
-                            </div>
-                        </div>
-                    </foreignObject>
-                    <text x="290" y="215" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="11px" text-anchor="middle">
-                        no
-                    </text>
-                </switch>
-            </g>
-        </g>
-        <g>
-            <path d="M 525 206.5 L 525 230 L 469.83 230 L 469.76 288.69" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-wHlzkij_edh3i_H4agUO; stroke-dashoffset: 16;"/>
-            <path d="M 469.75 293.94 L 466.26 286.94 L 469.76 288.69 L 473.26 286.95 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
-        </g>
-        <g>
-            <g transform="translate(-0.5 -0.5)">
-                <switch>
-                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-end; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 230px; margin-left: 477px;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-end; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 193px; margin-left: 554px;">
                             <div style="box-sizing: border-box; font-size: 0; text-align: left; color: black; ">
                                 <div style="display: inline-block; font-size: 12px; font-family: &quot;Arial&quot;, &quot;Helvetica&quot;; color: light-dark(black, #ededed); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
                                     <div style="padding:2px;border:1px solid gray;background:yellow;border-radius:2px;">
@@ -963,7 +805,7 @@
                             </div>
                         </div>
                     </foreignObject>
-                    <text x="477" y="230" fill="black" font-family="&quot;Arial&quot;, &quot;Helvetica&quot;" font-size="12px">
+                    <text x="554" y="193" fill="black" font-family="&quot;Arial&quot;, &quot;Helvetica&quot;" font-size="12px">
                         2.2
                     </text>
                 </switch>
@@ -973,7 +815,87 @@
             <g transform="translate(-0.5 -0.5)">
                 <switch>
                     <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 210px; margin-left: 537px;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 160px; margin-left: 496px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                <div style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); white-space: nowrap; ">
+                                    <span style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); font-family: system-ui, Ubuntu, &quot;Droid Sans&quot;, sans-serif; font-size: 9px; text-align: start; text-wrap-mode: wrap;">
+                                        Should multiple use cases
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="496" y="163" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="11px" text-anchor="middle">
+                        Should multiple use cases
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 300 194 L 337.88 194.86" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
+            <path d="M 343.13 194.97 L 336.05 198.32 L 337.88 194.86 L 336.21 191.32 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 154px; margin-left: 327px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #FFFFFF; ">
+                                <div style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: light-dark(#FFFFFF, #121212); white-space: nowrap; ">
+                                    <span style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); font-family: system-ui, Ubuntu, &quot;Droid Sans&quot;, sans-serif; font-size: 9px; text-align: start; text-wrap-mode: wrap;">
+                                        Should multiple use cases
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="327" y="157" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="11px" text-anchor="middle">
+                        Should multiple use cases
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 230 194.5 L 275 194" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-end; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 194px; margin-left: 253px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: left; color: black; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Arial&quot;, &quot;Helvetica&quot;; color: light-dark(black, #ededed); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    <div style="padding:2px;border:1px solid gray;background:yellow;border-radius:2px;">
+                                        2.1
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="253" y="194" fill="black" font-family="&quot;Arial&quot;, &quot;Helvetica&quot;" font-size="12px">
+                        2.1
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 287.5 181.5 L 300 194 L 287.5 206.5 L 275 194 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 283.75 187.75 L 287.5 192.5 L 291.25 187.75 L 292.25 189.13 L 288.61 194 L 292.25 198.88 L 291.25 200.25 L 287.5 195.5 L 283.75 200.25 L 282.75 198.88 L 286.37 194 L 282.75 189.13 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 402.6 210 L 402.6 252.5 L 402.94 289.65" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
+            <path d="M 402.99 294.9 L 399.43 287.93 L 402.94 289.65 L 406.43 287.87 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 287.5 206.5 L 287.5 250.8 L 287.71 288.78" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
+            <path d="M 291.5 210.5 L 283.5 218.5" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 287.74 294.03 L 284.2 287.05 L 287.71 288.78 L 291.2 287.01 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 212px; margin-left: 301px;">
                             <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
                                 <div style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
                                     no
@@ -981,11 +903,16 @@
                             </div>
                         </div>
                     </foreignObject>
-                    <text x="537" y="214" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="11px" text-anchor="middle">
+                    <text x="301" y="215" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="11px" text-anchor="middle">
                         no
                     </text>
                 </switch>
             </g>
+        </g>
+        <g>
+            <path d="M 525 206.5 L 525 230 L 469.8 230 L 469.75 288.69" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-O4ADTmBmd0WQTkxSPhA0; stroke-dashoffset: 16;"/>
+            <path d="M 529 210.5 L 521 218.5" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 469.75 293.94 L 466.26 286.94 L 469.75 288.69 L 473.26 286.94 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
         </g>
     </g>
     <switch>
