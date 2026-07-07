@@ -1,6 +1,12 @@
+# Equipe
+Caio Anderson Bezerra Fernandes
+Letícia Maria Bandeira de Lucena
+João Gonçalo de Souza Silva Neto
+Thiago Felippe de Lima Bandeira
+
 # Documentação
 
-Este diretório reúne a documentação arquitetural e funcional do sistema de caronas universitárias. Este README funciona como mapa de entrada para localizar cada artefato sem precisar navegar pela árvore inteira.
+Este diretório reúne a documentação arquitetural e funcional do sistema de caronas universitárias (UniCaronas). Este README funciona como mapa de entrada para localizar cada artefato sem precisar navegar pela árvore inteira.
 
 ## Visão geral
 
