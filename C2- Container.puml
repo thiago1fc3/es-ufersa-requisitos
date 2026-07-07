@@ -1,0 +1,31 @@
+@startuml
+!include <C4/C4_Container>
+LAYOUT_LEFT_RIGHT()
+
+Person(passageiro, "Passageiro", "Aluno com email institucional que busca e reserva caronas")
+Person(motorista, "Motorista", "Membro do publico geral que oferece caronas")
+
+System_Boundary(sistema, "Sistema Integrado de Caronas Universitarias") {
+  Container(app, "App Mobile", "React Native", "Busca e reserva caronas; criacao e gestao de ofertas")
+  Container(api, "API Backend", "Node.js", "Logica de negocio, CRUDs, reservas, notificacoes")
+  Container(chat, "Servico de Chat", "WebSocket", "Comunicacao em tempo real entre motorista e passageiro")
+  ContainerDb(db, "Banco de Dados", "PostgreSQL", "Usuarios, caronas, reservas, mensagens e historico")
+}
+
+System_Ext(email, "Provedor de Envio de Email", "Servico externo de email transacional")
+System_Ext(push, "AWS Push Notifications", "Servico externo de notificacoes push")
+
+Rel(passageiro, app, "Usa", "Mobile")
+Rel(motorista, app, "Usa", "Mobile")
+
+Rel(app, api, "Consome API", "HTTPS/JSON")
+Rel(app, chat, "Troca mensagens em tempo real", "WebSocket")
+
+Rel(api, db, "Ler/Gravar dados", "SQL/TCP")
+Rel(chat, db, "Persistir e consultar mensagens", "SQL/TCP")
+
+Rel(api, email, "Envia emails", "SMTP/API")
+Rel(api, push, "Dispara notificacoes", "HTTPS/API")
+
+SHOW_LEGEND()
+@enduml

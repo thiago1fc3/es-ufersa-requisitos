@@ -1,0 +1,147 @@
+@startuml C4_Component_Sistema_Caronas
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+
+LAYOUT_WITH_LEGEND()
+
+skinparam nodesep 25
+skinparam ranksep 35
+skinparam wrapWidth 220
+skinparam maxMessageSize 220
+
+title Diagrama de Componentes - API Backend do Sistema Universitário de Caronas
+
+Container(app, "App Mobile", "React Native / Flutter", "Interface usada por estudantes e motoristas")
+
+System_Boundary(api, "API Backend - Sistema de Caronas") {
+
+    Container_Boundary(auth_boundary, "Módulo de Autenticação") {
+        Component(authController, "Auth Controller", "REST Controller", "Gerencia login, logout e consulta de sessão do usuário")
+        Component(authService, "Auth Service", "Service", "Valida credenciais, orquestra login/logout")
+        Component(tokenService, "Token Service", "Service", "Gera e valida access_token e refresh_token")
+        Component(cookieManager, "Cookie Manager", "Component", "Adiciona/remove tokens dos cookies")
+    }
+
+    Container_Boundary(user_boundary, "Módulo de Usuários e Perfis") {
+        Component(userController, "User Controller", "REST Controller", "Cadastro e edição de perfil de estudantes e motoristas")
+        Component(userService, "User Service", "Service", "Regras de cadastro (validando e-mail institucional), edição de perfil")
+        Component(emailVerificationController, "Email Verification Controller", "REST Controller", "Confirmação do código de ativação enviado por e-mail")
+        Component(emailVerificationService, "Email Verification Service", "Service", "Gera código de ativação, envia e valida a confirmação do e-mail acadêmico, ativa a conta")
+        Component(docValidationService, "Document Validation Service", "Service", "Painel de validação de documentos do motorista")
+        Component(institutionValidationService, "Institution Validation Service", "Service", "Valida se o e-mail informado pertence a uma instituição de ensino previamente cadastrada")
+        Component(userRepository, "User Repository", "Repository", "Acesso a dados de usuários e credenciais")
+        Component(institutionRepository, "Institution Repository", "Repository", "Acesso aos dados das instituições de ensino cadastradas")
+    }
+
+    Container_Boundary(ride_boundary, "Módulo de Caronas") {
+        Component(rideOfferController, "Ride Offer Controller", "REST Controller", "Criar, editar e cancelar ofertas")
+        Component(rideOfferService, "Ride Offer Service", "Service", "Regras de aprovação automática/manual")
+        Component(rideSearchController, "Ride Search Controller", "REST Controller", "Busca e filtros de caronas")
+        Component(rideSearchService, "Ride Search Service", "Service", "Filtros por instituição, horário e tipo de aprovação")
+        Component(rideRepository, "Ride Repository", "Repository", "Acesso a dados de ofertas de carona")
+    }
+
+    Container_Boundary(reservation_boundary, "Módulo de Reservas") {
+        Component(reservationController, "Reservation Controller", "REST Controller", "Solicitar, aprovar, recusar, cancelar vaga")
+        Component(reservationService, "Reservation Service", "Service", "Fluxo de aprovação automática/manual e status")
+        Component(reservationRepository, "Reservation Repository", "Repository", "Acesso a dados de reservas")
+    }
+
+    Container_Boundary(comm_boundary, "Módulo de Comunicação") {
+        Component(notificationService, "Notification Service", "Service", "Notifica motorista/estudante sobre solicitação, aprovação e cancelamento")
+        Component(chatController, "Chat Controller", "REST/WebSocket Controller", "Chat interno liberado após confirmação")
+        Component(chatService, "Chat Service", "Service", "Regras de liberação e troca de mensagens")
+    }
+
+    Container_Boundary(trust_boundary, "Módulo de Confiança e Governança") {
+        Component(ratingController, "Rating Controller", "REST Controller", "Avaliação por estrelas e comentários")
+        Component(ratingService, "Rating Service", "Service", "Calcula nota média de motorista/estudante")
+        Component(reportController, "Report Controller", "REST Controller", "Denúncia de comportamento inadequado")
+        Component(reportService, "Report Service", "Service", "Regras de denúncia e painel de denúncias")
+        Component(adminService, "Admin Service", "Service", "Gestão de usuários e moderação")
+    }
+
+    Component(eventPublisher, "Event Publisher", "Component", "Publica eventos de login, logout, cadastro, reserva e notificação")
+}
+
+ContainerDb(database, "Banco de Dados", "PostgreSQL", "Usuários, caronas, reservas, avaliações, denúncias")
+System_Ext(emailService, "Serviço de E-mail", "Envio de código de ativação e recuperação de senha")
+System_Ext(pushService, "Serviço de Push/Notificação", "Envio de notificações em tempo real")
+
+' ---- Hints de layout em grade (2 colunas x 3 linhas) para evitar diagrama muito comprido ----
+Lay_D(app, api)
+Lay_R(auth_boundary, user_boundary)
+Lay_D(auth_boundary, ride_boundary)
+Lay_D(user_boundary, reservation_boundary)
+Lay_R(ride_boundary, reservation_boundary)
+Lay_D(ride_boundary, comm_boundary)
+Lay_D(reservation_boundary, trust_boundary)
+Lay_R(comm_boundary, trust_boundary)
+Lay_D(comm_boundary, eventPublisher)
+Lay_D(eventPublisher, database)
+Lay_R(database, emailService)
+Lay_R(emailService, pushService)
+
+' Frontend (container) -> Componentes da API
+Rel(app, authController, "Realiza login, logout e consulta de sessão", "HTTPS/JSON")
+Rel(app, userController, "Cadastro e perfil", "HTTPS/JSON")
+Rel(app, emailVerificationController, "Confirma código de ativação", "HTTPS/JSON")
+Rel(app, rideOfferController, "Gerencia ofertas", "HTTPS/JSON")
+Rel(app, rideSearchController, "Busca caronas", "HTTPS/JSON")
+Rel(app, reservationController, "Solicita/gerencia vagas", "HTTPS/JSON")
+Rel(app, chatController, "Troca mensagens", "WebSocket")
+Rel(app, ratingController, "Avalia usuários", "HTTPS/JSON")
+Rel(app, reportController, "Envia denúncias", "HTTPS/JSON")
+
+' Auth internals
+Rel(authController, authService, "Usa")
+Rel(authService, tokenService, "Gera/valida tokens")
+Rel(authService, cookieManager, "Define/remove cookies")
+Rel(authService, userRepository, "Verifica credenciais")
+Rel(authService, eventPublisher, "Publica evento de login/logout")
+
+' User internals
+Rel(userController, userService, "Usa")
+Rel(userService, institutionValidationService, "Valida e-mail institucional antes de prosseguir com o cadastro")
+Rel(institutionValidationService, institutionRepository, "Consulta se a instituição/domínio de e-mail está previamente cadastrada")
+Rel(userService, userRepository, "Lê/grava dados")
+Rel(userService, docValidationService, "Solicita validação de documentos")
+Rel(userService, emailVerificationService, "Solicita envio do código de ativação após validar o e-mail institucional")
+Rel(userService, eventPublisher, "Publica evento de cadastro realizado")
+
+' Confirmação de e-mail acadêmico
+Rel(emailVerificationController, emailVerificationService, "Usa")
+Rel(emailVerificationService, emailService, "Envia código de ativação / recuperação de senha")
+Rel(emailVerificationService, userRepository, "Consulta o código gerado e atualiza o status de verificação da conta")
+
+' Ride internals
+Rel(rideOfferController, rideOfferService, "Usa")
+Rel(rideOfferService, rideRepository, "Lê/grava ofertas")
+Rel(rideSearchController, rideSearchService, "Usa")
+Rel(rideSearchService, rideRepository, "Consulta ofertas")
+
+' Reservation internals
+Rel(reservationController, reservationService, "Usa")
+Rel(reservationService, reservationRepository, "Lê/grava reservas")
+Rel(reservationService, rideRepository, "Verifica disponibilidade da oferta")
+Rel(reservationService, eventPublisher, "Publica evento de reserva")
+
+' Comunicação
+Rel(eventPublisher, notificationService, "Dispara notificações")
+Rel(notificationService, pushService, "Envia push")
+Rel(chatController, chatService, "Usa")
+Rel(chatService, reservationRepository, "Verifica confirmação da reserva")
+
+' Confiança e governança
+Rel(ratingController, ratingService, "Usa")
+Rel(ratingService, database, "Lê/grava avaliações")
+Rel(reportController, reportService, "Usa")
+Rel(reportService, database, "Lê/grava denúncias")
+Rel(adminService, database, "Gerencia usuários e denúncias")
+
+' Repositories -> DB
+Rel(userRepository, database, "Lê/grava", "SQL")
+Rel(institutionRepository, database, "Lê/grava", "SQL")
+Rel(rideRepository, database, "Lê/grava", "SQL")
+Rel(reservationRepository, database, "Lê/grava", "SQL")
+
+@enduml

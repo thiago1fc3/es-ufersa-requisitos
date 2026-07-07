@@ -1,0 +1,38 @@
+@startuml C1_Contexto_UniCarona
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+
+LAYOUT_WITH_LEGEND()
+title Diagrama de Contexto (C1) - Sistema Universitário de Caronas (UniCarona)
+
+' --- ATORES / PESSOAS ---
+Person(estudante, "Estudante / Passageiro", "Membro da comunidade acadêmica que busca caronas, solicita vagas, avalia viagens e faz denúncias.")
+Person(motorista, "Motorista", "Estudante ou servidor com veículo que oferta caronas, gerencia aprovações de vagas e avalia passageiros.")
+Person(admin, "Administrador", "Responsável pela moderação, análise de denúncias e manutenção da segurança da plataforma.")
+
+' --- SISTEMA PRINCIPAL ---
+System(uniCarona, "UniCarona", "Plataforma de compartilhamento de caronas restrita à comunidade acadêmica para deslocamentos seguros e econômicos.")
+
+' --- SISTEMAS EXTERNOS ---
+System_Ext(email_sys, "Serviço de E-mail Institucional", "Servidor SMTP/E-mail acadêmico utilizado para envio de códigos de ativação, validação de domínio e recuperação de conta.")
+System_Ext(push_sys, "Serviço de Notificações Push", "Serviço externo (ex: Firebase/APNs) para alertas em tempo real no aplicativo móvel.")
+
+' --- RELACIONAMENTOS (ATORES -> SISTEMA) ---
+Rel(estudante, uniCarona, "Busca trajetos, solicita vagas, avalia usuários e denuncia", "HTTPS / App Móvel")
+Rel(motorista, uniCarona, "Cadastra veículos e rotas, aprova/recusa passageiros e avalia", "HTTPS / App Móvel")
+Rel(admin, uniCarona, "Gerencia moderação, analisa denúncias e aplica penalidades", "HTTPS / Painel Web")
+
+' --- RELACIONAMENTOS (SISTEMA -> ATORES: RETORNO DE VALOR) ---
+Rel_Back(estudante, uniCarona, "Exibe caronas compatíveis e confirmações de reserva")
+Rel_Back(motorista, uniCarona, "Notifica solicitações pendentes e histórico de viagens")
+
+' --- RELACIONAMENTOS (SISTEMA -> SISTEMAS EXTERNOS) ---
+Rel(uniCarona, email_sys, "Envia requisições de e-mail de ativação e validação", "SMTP / API")
+Rel(uniCarona, push_sys, "Dispara alertas de novas solicitações, aprovações e cancelamentos", "API REST")
+
+' --- RELACIONAMENTOS (SISTEMAS EXTERNOS -> ATORES) ---
+Rel(email_sys, estudante, "Envia código de ativação de conta")
+Rel(email_sys, motorista, "Envia código de ativação de conta")
+Rel(push_sys, estudante, "Entrega notificações de status de reserva no smartphone")
+Rel(push_sys, motorista, "Entrega notificações de novas solicitações de vaga no smartphone")
+
+@enduml

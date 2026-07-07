@@ -1,0 +1,846 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" style="background: #ffffff; background-color: light-dark(#ffffff, #121212);" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1161px" height="814px" viewBox="-0.5 -0.5 1161 814" content="&lt;mxfile pages=&quot;2&quot;&gt;&lt;diagram id=&quot;AIa7ZfHKhshwvUPhgXxd&quot; name=&quot;C4 - Fluxo de cadastro de empresa&quot;&gt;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&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <defs/>
+    <rect fill="#ffffff" width="100%" height="100%" x="0" y="0" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+    <g>
+        <g>
+            <rect x="0" y="0" width="1160" height="50" rx="7.5" ry="7.5" fill="#fff2cc" stroke="#d6b656" pointer-events="all" style="fill: light-dark(rgb(255, 242, 204), rgb(40, 29, 0)); stroke: light-dark(rgb(214, 182, 86), rgb(109, 81, 0));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1158px; height: 1px; padding-top: 25px; margin-left: 1px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 14px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; font-weight: bold; white-space: normal; word-wrap: normal; ">
+                                    FLUXO DE APROVAR VAGAS
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="580" y="29" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="14px" text-anchor="middle" font-weight="bold">
+                        FLUXO DE APROVAR VAGAS
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="1" y="65" width="1159" height="227" fill="none" stroke="#cc0000" pointer-events="all" style="stroke: light-dark(rgb(204, 0, 0), rgb(255, 163, 163));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe flex-start; width: 1151px; height: 1px; padding-top: 55px; margin-left: 6px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: left; max-height: 237px; overflow: hidden; color: #000000; ">
+                                <div style="display: inline-block; font-size: 9px; font-family: &quot;Courier New&quot;; color: light-dark(#000000, #ededed); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    <pre>
+                                        <font>
+                                            <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                                                <font face="Courier New" style="">
+                                                    <br/>
+                                                </font>
+                                            </font>
+                                            <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                                                <font face="Courier New">
+                                                    <b style="">
+                                                        <font>
+                                                            [PATCH]
+                                                        </font>
+                                                    </b>
+                                                </font>
+                                                <b>
+                                                    <span style="background-color: transparent;">
+                                                    </span>
+                                                    /api/v1/rides/5cc881b2-eec5-4123-9634-999b7ca22111/reservations/7dd991c3-ffa1-4777-8822-333b7ca55999
+                                                </b>
+                                                <span style="background-color: transparent;">
+                                                    <b>
+                                                        <br/>
+                                                    </b>
+                                                </span>
+                                            </font>
+                                            <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));" face="Courier New">
+                                                <b>
+                                                    <br/>
+                                                    request_body:
+                                                </b>
+                                            </font>
+                                            <br/>
+                                            <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));" face="Courier New">
+                                                <span class="undefined" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(230, 232, 240), rgb(36, 37, 44));">
+                                                    {
+                                                    <br/>
+                                                </span>
+                                                <span class="CS0cqb" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(129, 201, 149);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(129, 201, 149), rgb(35, 97, 52));">
+                                                    "status"
+                                                </span>
+                                                <span class="undefined" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(230, 232, 240), rgb(36, 37, 44));">
+                                                    :
+                                                </span>
+                                                <span class="CS0cqb" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(129, 201, 149);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(129, 201, 149), rgb(35, 97, 52));">
+                                                    "APPROVED"
+                                                </span>
+                                            </font>
+                                            <br/>
+                                            <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));" face="Courier New">
+                                                <span class="undefined" aria-owns="action-menu-parent-container" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(230, 232, 240), rgb(36, 37, 44));">
+                                                    }
+                                                </span>
+                                            </font>
+                                            <br/>
+                                            <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));" face="Courier New">
+                                                <font style="">
+                                                    <b>
+                                                        response_body:
+                                                    </b>
+                                                </font>
+                                            </font>
+                                            <br/>
+                                            <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));" face="Courier New">
+                                                <span class="undefined" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(230, 232, 240), rgb(36, 37, 44));">
+                                                    {
+                                                </span>
+                                            </font>
+                                            <br/>
+                                            <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));" face="Courier New">
+                                                <span class="CS0cqb" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(129, 201, 149);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(129, 201, 149), rgb(35, 97, 52));">
+                                                    "reservationId"
+                                                </span>
+                                                <span class="undefined" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(230, 232, 240), rgb(36, 37, 44));">
+                                                    :
+                                                </span>
+                                                <span class="CS0cqb" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(129, 201, 149);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(129, 201, 149), rgb(35, 97, 52));">
+                                                    "7dd991c3-ffa1-4777-8822-333b7ca55999"
+                                                </span>
+                                                <span class="undefined" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(230, 232, 240), rgb(36, 37, 44));">
+                                                    ,
+                                                </span>
+                                            </font>
+                                            <br/>
+                                            <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));" face="Courier New">
+                                                <span class="CS0cqb" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(129, 201, 149);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(129, 201, 149), rgb(35, 97, 52));">
+                                                    "updatedAt"
+                                                </span>
+                                                <span class="undefined" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(230, 232, 240), rgb(36, 37, 44));">
+                                                    :
+                                                </span>
+                                                <span class="CS0cqb" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(129, 201, 149);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(129, 201, 149), rgb(35, 97, 52));">
+                                                    "2026-06-16T19:15:00Z"
+                                                </span>
+                                                <span class="undefined" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(230, 232, 240), rgb(36, 37, 44));">
+                                                    ,
+                                                </span>
+                                            </font>
+                                            <br/>
+                                            <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));" face="Courier New">
+                                                <span class="CS0cqb" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(129, 201, 149);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(129, 201, 149), rgb(35, 97, 52));">
+                                                    "status"
+                                                </span>
+                                                <span class="undefined" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(230, 232, 240), rgb(36, 37, 44));">
+                                                    :
+                                                </span>
+                                                <span class="CS0cqb" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(129, 201, 149);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(129, 201, 149), rgb(35, 97, 52));">
+                                                    "APPROVED"
+                                                </span>
+                                            </font>
+                                            <br/>
+                                            <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));" face="Courier New">
+                                                <span class="undefined" aria-owns="action-menu-parent-container" data-copy-service-computed-style="font-family: monospace; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" style="font-family: monospace; margin: 0px; border-bottom: 0px light-dark(rgb(230, 232, 240), rgb(36, 37, 44));">
+                                                    }
+                                                </span>
+                                            </font>
+                                        </font>
+                                    </pre>
+                                    <div>
+                                        <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));" face="Courier New">
+                                            <font>
+                                                response_status_code: 200 [success]
+                                            </font>
+                                        </font>
+                                    </div>
+                                    <div>
+                                        <font face="Courier New">
+                                            <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                                                response_status_code: 400 [error in decode body]
+                                            </font>
+                                        </font>
+                                    </div>
+                                    <div>
+                                        <span style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183));">
+                                            response_status_code: 403 [f
+                                        </span>
+                                        orbidden
+                                        <span style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183));">
+                                            ]
+                                        </span>
+                                        <font face="Courier New">
+                                            <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"></font>
+                                        </font>
+                                    </div>
+                                    <div>
+                                        <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));" face="Courier New">
+                                            <span>
+                                                response_status_code: 404 [not found]
+                                            </span>
+                                        </font>
+                                    </div>
+                                    <div>
+                                        <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));" face="Courier New">
+                                            response_status_code: 409 [conflict]
+                                            <br/>
+                                            <font style="">
+                                                response_status_code: 500 [not mapped usecase error]
+                                            </font>
+                                        </font>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="6" y="64" fill="#000000" font-family="&quot;Courier New&quot;" font-size="9px">
+                        [PATCH] /api/v1/rides/5cc881b2-eec5-4123-9634-999b7ca22111/reservations/7dd991c3-ffa1-4777-8822-333b7ca55999...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 21 303 L 1 303 L 1 813 L 21 813" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 21 303 L 1160 303 L 1160 813 L 21 813" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 21 303 L 21 813" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)rotate(-90 11 558)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 508px; height: 1px; padding-top: 558px; margin-left: -243px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; font-weight: bold; white-space: normal; word-wrap: normal; ">
+                                    <span style="color: light-dark(rgb(51, 51, 51), rgb(193, 193, 193)); font-size: 14px; font-weight: normal;">
+                                        Aprovar Vaga
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="11" y="562" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle" font-weight="bold">
+                        Aprovar Vaga
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 124.46 498.98 L 122.46 699.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 122.41 704.88 L 118.98 697.85 L 122.46 699.63 L 125.98 697.92 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 489 532 L 489 505.87" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 489 500.62 L 492.5 507.62 L 489 505.87 L 485.5 507.62 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1091 564 L 1091 503.37" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1091 498.12 L 1094.5 505.12 L 1091 503.37 L 1087.5 505.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 41 303 L 21 303 L 21 524 L 41 524" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 41 303 L 1160 303 L 1160 524 L 41 524" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 41 303 L 41 524" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)rotate(-90 31 413.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 414px; margin-left: 31px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    Frontend
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="31" y="417" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Frontend
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <ellipse cx="183.5" cy="348" rx="25" ry="25" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 62 428.5 C 62 422.98 66.48 418.5 72 418.5 L 386 418.5 C 391.52 418.5 396 422.98 396 428.5 L 396 488.5 C 396 494.02 391.52 498.5 386 498.5 L 72 498.5 C 66.48 498.5 62 494.02 62 488.5 L 62 428.5 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212));"/>
+            <path d="M 64 429.5 L 64 487.5 C 64 492.47 68.03 496.5 73 496.5 L 385 496.5 C 389.97 496.5 394 492.47 394 487.5 L 394 429.5 C 394 424.53 389.97 420.5 385 420.5 L 73 420.5 C 68.03 420.5 64 424.53 64 429.5" fill="transparent" stroke="none" pointer-events="all" style="fill: transparent;"/>
+            <path d="M 62 428.5 C 62 422.98 66.48 418.5 72 418.5 L 386 418.5 C 391.52 418.5 396 422.98 396 428.5 L 396 488.5 C 396 494.02 391.52 498.5 386 498.5 L 72 498.5 C 66.48 498.5 62 494.02 62 488.5 L 62 428.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <rect x="66" y="422.5" width="18" height="13" fill="#000000" stroke="#ffffff" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(#ffffff, var(--ge-dark-color, #121212));"/>
+            <path d="M 66 422.5 L 75 429 L 84 422.5" fill="none" stroke="#ffffff" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(#ffffff, var(--ge-dark-color, #121212));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 332px; height: 1px; padding-top: 459px; margin-left: 63px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Envia dados válidos para
+                                    <font face="Courier New" style="scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251); font-family: &quot;Courier New&quot;; font-size: 9px; text-align: left; white-space: nowrap; color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                                        <br style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251);"/>
+                                        <b style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251);">
+                                            <font style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251);">
+                                                [PATCH]
+                                            </font>
+                                        </b>
+                                    </font>
+                                    <span style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251); font-family: &quot;Courier New&quot;; font-size: 9px; text-align: left; white-space: nowrap; background-color: transparent;">
+                                        <b style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251);">
+                                        </b>
+                                    </span>
+                                    <b style="background-color: transparent; color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); font-family: &quot;Courier New&quot;; font-size: 9px; text-align: left; white-space: nowrap; scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251);">
+                                        /api/v1/rides/{ride_id}/reservations/{reservationId}
+                                    </b>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="229" y="462" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Envia dados válidos para...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 429 428.5 C 429 422.98 433.48 418.5 439 418.5 L 539 418.5 C 544.52 418.5 549 422.98 549 428.5 L 549 489.5 C 549 495.02 544.52 499.5 539 499.5 L 439 499.5 C 433.48 499.5 429 495.02 429 489.5 L 429 428.5 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212));"/>
+            <path d="M 431 429.5 L 431 488.5 C 431 493.47 435.03 497.5 440 497.5 L 538 497.5 C 542.97 497.5 547 493.47 547 488.5 L 547 429.5 C 547 424.53 542.97 420.5 538 420.5 L 440 420.5 C 435.03 420.5 431 424.53 431 429.5" fill="transparent" stroke="none" pointer-events="all" style="fill: transparent;"/>
+            <path d="M 429 428.5 C 429 422.98 433.48 418.5 439 418.5 L 539 418.5 C 544.52 418.5 549 422.98 549 428.5 L 549 489.5 C 549 495.02 544.52 499.5 539 499.5 L 439 499.5 C 433.48 499.5 429 495.02 429 489.5 L 429 428.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 459px; margin-left: 430px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    <span style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-size: 10px;">
+                                        Exibe o(s) erro(s) retornados
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="489" y="463" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Exibe o(s) erro(s) r...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <ellipse cx="489" cy="348" rx="25" ry="25" fill="#ffffff" stroke="#000000" stroke-width="3" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <ellipse cx="489" cy="348" rx="22.5" ry="22.5" fill="#000000" stroke="#ffffff" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(#ffffff, var(--ge-dark-color, #121212));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 380px; margin-left: 489px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, #121212); white-space: nowrap; ">
+                                    Finalizado com erro
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="489" y="392" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Finaliza...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <ellipse cx="1091" cy="351" rx="25" ry="25" fill="#ffffff" stroke="#000000" stroke-width="3" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 383px; margin-left: 1091px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, #121212); white-space: nowrap; ">
+                                    Finalizado com sucesso
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="1091" y="395" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Finaliza...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 183.5 373 L 183.57 412.61" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 183.57 417.86 L 180.06 410.87 L 183.57 412.61 L 187.06 410.86 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 489 418.5 L 489 379.37" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 489 374.12 L 492.5 381.12 L 489 379.37 L 485.5 381.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1091 417 L 1091 382.37" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1091 377.12 L 1094.5 384.12 L 1091 382.37 L 1087.5 384.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1031 427 C 1031 421.48 1035.48 417 1041 417 L 1141 417 C 1146.52 417 1151 421.48 1151 427 L 1151 487 C 1151 492.52 1146.52 497 1141 497 L 1041 497 C 1035.48 497 1031 492.52 1031 487 L 1031 427 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212));"/>
+            <path d="M 1033 428 L 1033 486 C 1033 490.97 1037.03 495 1042 495 L 1140 495 C 1144.97 495 1149 490.97 1149 486 L 1149 428 C 1149 423.03 1144.97 419 1140 419 L 1042 419 C 1037.03 419 1033 423.03 1033 428" fill="transparent" stroke="none" pointer-events="all" style="fill: transparent;"/>
+            <path d="M 1031 427 C 1031 421.48 1035.48 417 1041 417 L 1141 417 C 1146.52 417 1151 421.48 1151 427 L 1151 487 C 1151 492.52 1146.52 497 1141 497 L 1041 497 C 1035.48 497 1031 492.52 1031 487 L 1031 427 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 457px; margin-left: 1032px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    <span style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); font-size: 10px;">
+                                        Apresentar tela de status da aprovação de vaga
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="1091" y="461" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Apresentar tela de s...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 41 524 L 21 524 L 21 813 L 41 813" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 41 524 L 1160 524 L 1160 813 L 41 813" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 41 524 L 41 813" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)rotate(-90 31 668.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 669px; margin-left: 31px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; font-weight: bold; white-space: nowrap; ">
+                                    backend
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="31" y="672" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle" font-weight="bold">
+                        backend
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 237 721 L 262 746 L 237 771 L 212 746 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 229.5 733.5 L 237 743 L 244.5 733.5 L 246.5 736.25 L 239.23 746 L 246.5 755.75 L 244.5 758.5 L 237 749 L 229.5 758.5 L 227.5 755.75 L 234.74 746 L 227.5 736.25 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 430 746 L 457.63 746" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 462.88 746 L 455.88 749.5 L 457.63 746 L 455.88 742.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 310 716 C 310 710.48 314.48 706 320 706 L 420 706 C 425.52 706 430 710.48 430 716 L 430 776 C 430 781.52 425.52 786 420 786 L 320 786 C 314.48 786 310 781.52 310 776 L 310 716 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212));"/>
+            <path d="M 312 717 L 312 775 C 312 779.97 316.03 784 321 784 L 419 784 C 423.97 784 428 779.97 428 775 L 428 717 C 428 712.03 423.97 708 419 708 L 321 708 C 316.03 708 312 712.03 312 717" fill="transparent" stroke="none" pointer-events="all" style="fill: transparent;"/>
+            <path d="M 310 716 C 310 710.48 314.48 706 320 706 L 420 706 C 425.52 706 430 710.48 430 716 L 430 776 C 430 781.52 425.52 786 420 786 L 320 786 C 314.48 786 310 781.52 310 776 L 310 716 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 746px; margin-left: 311px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    <span style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-size: 10px;">
+                                        Verifica se o usuário possui credenciais válidas
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="370" y="750" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Verifica se o usuári...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 262 746 L 303.63 746" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 308.88 746 L 301.88 749.5 L 303.63 746 L 301.88 742.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 779px; margin-left: 287px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                <div style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); white-space: nowrap; ">
+                                    <span style="font-size: 10px; text-wrap-mode: wrap; background-color: light-dark(rgb(251, 251, 251), rgb(21, 21, 21));">
+                                        Os dados estão corretos
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="287" y="782" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="11px" text-anchor="middle">
+                        Os dados estão corretos
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 182 746 L 205.63 746" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 210.88 746 L 203.88 749.5 L 205.63 746 L 203.88 742.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 62 716 C 62 710.48 66.48 706 72 706 L 172 706 C 177.52 706 182 710.48 182 716 L 182 776 C 182 781.52 177.52 786 172 786 L 72 786 C 66.48 786 62 781.52 62 776 L 62 716 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212));"/>
+            <path d="M 64 717 L 64 775 C 64 779.97 68.03 784 73 784 L 171 784 C 175.97 784 180 779.97 180 775 L 180 717 C 180 712.03 175.97 708 171 708 L 73 708 C 68.03 708 64 712.03 64 717" fill="transparent" stroke="none" pointer-events="all" style="fill: transparent;"/>
+            <path d="M 62 716 C 62 710.48 66.48 706 72 706 L 172 706 C 177.52 706 182 710.48 182 716 L 182 776 C 182 781.52 177.52 786 172 786 L 72 786 C 66.48 786 62 781.52 62 776 L 62 716 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <rect x="66" y="710" width="18" height="14" fill="transparent" stroke="#000000" pointer-events="all" style="fill: transparent; stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 66 713.23 L 84 713.23 M 66.18 718.62 L 83.89 718.62 M 70.5 713.23 L 70.5 724" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 746px; margin-left: 63px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    <span style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                                        Recebe e valida os dados da requisição
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="122" y="750" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Recebe e valida os d...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 489 721 L 489 695.37" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 489 690.12 L 492.5 697.12 L 489 695.37 L 485.5 697.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 711px; margin-left: 461px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                <div style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); white-space: nowrap; ">
+                                    <span style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-size: 10px; text-wrap-mode: wrap; background-color: light-dark(rgb(251, 251, 251), rgb(21, 21, 21));">
+                                        Ocorreu um erro
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="461" y="714" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="11px" text-anchor="middle">
+                        Ocorreu um erro
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 489 721 L 514 746 L 489 771 L 464 746 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 481.5 733.5 L 489 743 L 496.5 733.5 L 498.5 736.25 L 491.23 746 L 498.5 755.75 L 496.5 758.5 L 489 749 L 481.5 758.5 L 479.5 755.75 L 486.74 746 L 479.5 736.25 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 177 600 C 177 594.48 181.48 590 187 590 L 287 590 C 292.52 590 297 594.48 297 600 L 297 660 C 297 665.52 292.52 670 287 670 L 187 670 C 181.48 670 177 665.52 177 660 L 177 600 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212));"/>
+            <path d="M 179 601 L 179 659 C 179 663.97 183.03 668 188 668 L 286 668 C 290.97 668 295 663.97 295 659 L 295 601 C 295 596.03 290.97 592 286 592 L 188 592 C 183.03 592 179 596.03 179 601" fill="transparent" stroke="none" pointer-events="all" style="fill: transparent;"/>
+            <path d="M 177 600 C 177 594.48 181.48 590 187 590 L 287 590 C 292.52 590 297 594.48 297 600 L 297 660 C 297 665.52 292.52 670 287 670 L 187 670 C 181.48 670 177 665.52 177 660 L 177 600 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 630px; margin-left: 178px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    <span style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-size: 10px;">
+                                        Retorna o(s) erro(s) de validação
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="237" y="634" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Retorna o(s) erro(s)...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 429 619 C 429 613.48 433.48 609 439 609 L 539 609 C 544.52 609 549 613.48 549 619 L 549 679 C 549 684.52 544.52 689 539 689 L 439 689 C 433.48 689 429 684.52 429 679 L 429 619 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212));"/>
+            <path d="M 431 620 L 431 678 C 431 682.97 435.03 687 440 687 L 538 687 C 542.97 687 547 682.97 547 678 L 547 620 C 547 615.03 542.97 611 538 611 L 440 611 C 435.03 611 431 615.03 431 620" fill="transparent" stroke="none" pointer-events="all" style="fill: transparent;"/>
+            <path d="M 429 619 C 429 613.48 433.48 609 439 609 L 539 609 C 544.52 609 549 613.48 549 619 L 549 679 C 549 684.52 544.52 689 539 689 L 439 689 C 433.48 689 429 684.52 429 679 L 429 619 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 649px; margin-left: 430px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    <span style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-size: 10px;">
+                                        Retorna o erro
+                                    </span>
+                                    <div style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251); font-size: 10px;">
+                                        <i style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251);">
+                                            <font style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251); font-size: 8px;">
+                                                errOnInvalidCredentials
+                                            </font>
+                                        </i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="489" y="653" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Retorna o erro...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 514 746 L 599.63 746" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 518 742 L 526 750" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 604.88 746 L 597.88 749.5 L 599.63 746 L 597.88 742.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 237 721 L 237 676.37" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 233 717 L 241 709" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 237 671.12 L 240.5 678.12 L 237 676.37 L 233.5 678.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 489 532 L 514 557 L 489 582 L 464 557 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 481.5 544.5 L 489 554 L 496.5 544.5 L 498.5 547.25 L 491.23 557 L 498.5 566.75 L 496.5 569.5 L 489 560 L 481.5 569.5 L 479.5 566.75 L 486.74 557 L 479.5 547.25 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 489 609 L 489 588.37" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 489 583.12 L 492.5 590.12 L 489 588.37 L 485.5 590.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 238.08 590 L 238.73 566 Q 239 556 249 556.04 L 457.63 556.97" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 462.88 557 L 455.87 560.46 L 457.63 556.97 L 455.9 553.46 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1031 574 C 1031 568.48 1035.48 564 1041 564 L 1141 564 C 1146.52 564 1151 568.48 1151 574 L 1151 634 C 1151 639.52 1146.52 644 1141 644 L 1041 644 C 1035.48 644 1031 639.52 1031 634 L 1031 574 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212));"/>
+            <path d="M 1033 575 L 1033 633 C 1033 637.97 1037.03 642 1042 642 L 1140 642 C 1144.97 642 1149 637.97 1149 633 L 1149 575 C 1149 570.03 1144.97 566 1140 566 L 1042 566 C 1037.03 566 1033 570.03 1033 575" fill="transparent" stroke="none" pointer-events="all" style="fill: transparent;"/>
+            <path d="M 1031 574 C 1031 568.48 1035.48 564 1041 564 L 1141 564 C 1146.52 564 1151 568.48 1151 574 L 1151 634 C 1151 639.52 1146.52 644 1141 644 L 1041 644 C 1035.48 644 1031 639.52 1031 634 L 1031 574 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 604px; margin-left: 1032px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    <span style="font-size: 10px;">
+                                        Retorna com os dados da reserva e status 200
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="1091" y="608" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Retorna com os dados...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 631 721 L 656 746 L 631 771 L 606 746 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 623.5 733.5 L 631 743 L 638.5 733.5 L 640.5 736.25 L 633.23 746 L 640.5 755.75 L 638.5 758.5 L 631 749 L 623.5 758.5 L 621.5 755.75 L 628.74 746 L 621.5 736.25 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 571 541 C 571 535.48 575.48 531 581 531 L 681 531 C 686.52 531 691 535.48 691 541 L 691 572 C 691 577.52 686.52 582 681 582 L 581 582 C 575.48 582 571 577.52 571 572 L 571 541 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212));"/>
+            <path d="M 573 542 L 573 571 C 573 575.97 577.03 580 582 580 L 680 580 C 684.97 580 689 575.97 689 571 L 689 542 C 689 537.03 684.97 533 680 533 L 582 533 C 577.03 533 573 537.03 573 542" fill="transparent" stroke="none" pointer-events="all" style="fill: transparent;"/>
+            <path d="M 571 541 C 571 535.48 575.48 531 581 531 L 681 531 C 686.52 531 691 535.48 691 541 L 691 572 C 691 577.52 686.52 582 681 582 L 581 582 C 575.48 582 571 577.52 571 572 L 571 541 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 557px; margin-left: 572px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    <span style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-size: 10px;">
+                                        Retorna o erro
+                                    </span>
+                                    <div style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251); font-size: 10px;">
+                                        <i style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251);">
+                                            <font style="color: light-dark(rgb(63, 63, 63), rgb(183, 183, 183)); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251); font-size: 8px;">
+                                                errOnConflict
+                                            </font>
+                                        </i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="631" y="560" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Retorna o erro...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 631 721 L 631 588.37" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 631 583.12 L 634.5 590.12 L 631 588.37 L 627.5 590.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 650px; margin-left: 632px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                <div style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); white-space: nowrap; ">
+                                    Não tem mais vaga disponível
+                                    <br/>
+                                    OU
+                                    <br/>
+                                    estudante possui reserva ativa
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="632" y="653" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="11px" text-anchor="middle">
+                        Não tem mais vaga disponível...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 686 716 C 686 710.48 690.48 706 696 706 L 803 706 C 808.52 706 813 710.48 813 716 L 813 776 C 813 781.52 808.52 786 803 786 L 696 786 C 690.48 786 686 781.52 686 776 L 686 716 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212));"/>
+            <path d="M 688 717 L 688 775 C 688 779.97 692.03 784 697 784 L 802 784 C 806.97 784 811 779.97 811 775 L 811 717 C 811 712.03 806.97 708 802 708 L 697 708 C 692.03 708 688 712.03 688 717" fill="transparent" stroke="none" pointer-events="all" style="fill: transparent;"/>
+            <path d="M 686 716 C 686 710.48 690.48 706 696 706 L 803 706 C 808.52 706 813 710.48 813 716 L 813 776 C 813 781.52 808.52 786 803 786 L 696 786 C 690.48 786 686 781.52 686 776 L 686 716 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 125px; height: 1px; padding-top: 746px; margin-left: 687px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Tenta atualizar os dados da reserva no repositório de dados
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="750" y="750" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Tenta atualizar os da...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 656 746 L 679.63 746" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 660 742 L 668 750" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 684.88 746 L 677.88 749.5 L 679.63 746 L 677.88 742.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 571 556.76 L 520.37 556.97" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 515.12 557 L 522.1 553.47 L 520.37 556.97 L 522.13 560.47 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1091 706 L 1091 650.37" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1091 645.12 L 1094.5 652.12 L 1091 650.37 L 1087.5 652.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1031 716 C 1031 710.48 1035.48 706 1041 706 L 1141 706 C 1146.52 706 1151 710.48 1151 716 L 1151 776 C 1151 781.52 1146.52 786 1141 786 L 1041 786 C 1035.48 786 1031 781.52 1031 776 L 1031 716 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212));"/>
+            <path d="M 1033 717 L 1033 775 C 1033 779.97 1037.03 784 1042 784 L 1140 784 C 1144.97 784 1149 779.97 1149 775 L 1149 717 C 1149 712.03 1144.97 708 1140 708 L 1042 708 C 1037.03 708 1033 712.03 1033 717" fill="transparent" stroke="none" pointer-events="all" style="fill: transparent;"/>
+            <path d="M 1031 716 C 1031 710.48 1035.48 706 1041 706 L 1141 706 C 1146.52 706 1151 710.48 1151 716 L 1151 776 C 1151 781.52 1146.52 786 1141 786 L 1041 786 C 1035.48 786 1031 781.52 1031 776 L 1031 716 Z" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <ellipse cx="1041" cy="716" rx="10" ry="10" fill="transparent" stroke="#000000" pointer-events="all" style="fill: transparent; stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <rect x="1034" y="712" width="14" height="8" fill="transparent" stroke="#000000" pointer-events="all" style="fill: transparent; stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1034 712 L 1041 716 L 1048 712" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 746px; margin-left: 1032px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    <span style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-size: 10px;">
+                                        Publica evento de reserva atualizada
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="1091" y="750" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Publica evento de re...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 894 721 L 919 746 L 894 771 L 869 746 Z" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 886.5 733.5 L 894 743 L 901.5 733.5 L 903.5 736.25 L 896.23 746 L 903.5 755.75 L 901.5 758.5 L 894 749 L 886.5 758.5 L 884.5 755.75 L 891.74 746 L 884.5 736.25 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 813 746 L 862.63 746" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 867.88 746 L 860.88 749.5 L 862.63 746 L 860.88 742.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 919 746 L 1024.63 746" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1029.88 746 L 1022.88 749.5 L 1024.63 746 L 1022.88 742.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 894 721 L 894 469 Q 894 459 884 459 L 555.37 459" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 550.12 459 L 557.12 455.5 L 555.37 459 L 557.12 462.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 643px; margin-left: 897px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                <div style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); white-space: nowrap; ">
+                                    <span style="font-family: monospace; font-size: 0px; text-align: start; background-color: light-dark(rgb(251, 251, 251), rgb(21, 21, 21));">
+                                        %3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%26lt%3Bspan%20style%3D%26quot%3Bcolor%3A%20rgb(0%2C%200%2C%200)%3B%20font-size%3A%2010px%3B%20text-wrap-mode%3A%20wrap%3B%20background-color%3A%20rgb(251%2C%20251%2C%20251)%3B%26quot%3B%26gt%3BOcorreu%20um%20erro%3F%26lt%3B%2Fspan%26gt%3B%22%20style%3D%22edgeLabel%3Bhtml%3D1%3Balign%3Dcenter%3BverticalAlign%3Dmiddle%3Bresizable%3D0%3Bpoints%3D%5B%5D%3B%22%20vertex%3D%221%22%20connectable%3D%220%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%223970%22%20y%3D%22741%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="897" y="646" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="11px" text-anchor="middle">
+                        %3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%26lt%3Bspan%20style%3D%26quot%3Bcolor%3A%20rgb(0%2C%200%2C%200)%3B%20font-size%3A%2010px%3B%20text-wrap-mode%3A%20wrap%3B%20background-color%3A%20rgb(251%2C%20251%2C%20251)%3B%26quot%3B%26gt%3BOcorreu%20um%20erro%3F%26lt%3B%2Fspan%26gt%3B%22%20style%3D%22edgeLabel%3Bhtml%3D1%3Balign%3Dcenter%3BverticalAlign%3Dmiddle%3Bresizable%3D0%3Bpoints%3D%5B%5D%3B%22%20vertex%3D%221%22%20connectable%3D%220%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%223970%22%20y%3D%22741%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 643px; margin-left: 895px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                <div style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); white-space: nowrap; ">
+                                    Ocorreu um erro
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="895" y="646" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="11px" text-anchor="middle">
+                        Ocorreu um erro
+                    </text>
+                </switch>
+            </g>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.drawio.com/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Text is not SVG - cannot display
+            </text>
+        </a>
+    </switch>
+</svg>

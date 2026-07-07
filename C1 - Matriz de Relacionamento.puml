@@ -1,0 +1,20 @@
+@startsalt Matriz_Relacionamentos_UniCarona
+title Matriz de Relacionamentos e Interações - UniCarona
+
+{#
+  **Origem (Quem envia)** | **Destino (Quem recebe)** | **Ação / Interação Principal** | **Canal / Protocolo**
+  
+  Estudante / Passageiro | UniCarona | Cadastro, busca de trajetos, solicitação de vaga, avaliação e denúncia | HTTPS / App Móvel
+  Motorista | UniCarona | Cadastro de veículo, oferta de carona, aprovação/recusa de vagas e avaliação | HTTPS / App Móvel
+  Administrador | UniCarona | Análise de denúncias, suspensão de usuários e monitoramento | HTTPS / Painel Web
+  
+  UniCarona | Estudante / Passageiro | Exibição de resultados filtrados, status de reserva e histórico | Interface App / JSON
+  UniCarona | Motorista | Exibição de solicitações pendentes, status da viagem e avaliações | Interface App / JSON
+  
+  UniCarona | E-mail Institucional | Disparo de tokens de validação de domínio (@inst.edu.br) e senhas | API / SMTP
+  UniCarona | Notificações Push | Envio de eventos de alerta (vaga aprovada, nova solicitação, cancelamento) | API REST (FCM/APNs)
+  
+  E-mail Institucional | Usuários (Est./Mot.) | Entrega de e-mail de confirmação de cadastro e recuperação | Protocolo de E-mail (IMAP/POP3)
+  Notificações Push | Usuários (Est./Mot.) | Exibição de alertas pop-up no dispositivo móvel em tempo real | Push Notification iOS/Android
+}
+@endsalt
